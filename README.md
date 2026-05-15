@@ -164,6 +164,15 @@ var ofd = new OFDReader(@"E:\\test.ofd");
 var ofd = new OFDWriter(@"E:\\test.ofd");
 ```
 
+### PDF 转 OFD
+
+```csharp
+using XiaoFeng.Ofd.Converters;
+
+var converter = new PdfToOfdConverter();
+var result = converter.Convert(@"D:\\Code\\XiaoFeng.Ofd\\Test\\test.pdf", @"D:\\Code\\XiaoFeng.Ofd\\Test\\test.ofd");
+```
+
 ### 数字签章
 
 ### 合并文档

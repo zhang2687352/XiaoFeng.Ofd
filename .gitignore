@@ -21,3 +21,4 @@ bld/
 *.nuspec
 *.nupkg
 *.rar
+Test/*.ofd
